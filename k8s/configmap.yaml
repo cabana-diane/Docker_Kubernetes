@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+data:
+  REDIS_HOST: "redis-service"
+  REDIS_PORT: "6379"
+  STREAM_NAME: "invoice_stream"
+  GROUP_NAME: "invoice_workers"
+  RESULTS_KEY: "invoice_results"
+  PROCESSED_SET: "processed_task_ids"
+  TOTAL_TASKS: "20000"
+  HASH_ROUNDS: "50"
+  CLAIM_IDLE_MS: "10000"
